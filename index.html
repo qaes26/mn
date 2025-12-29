@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملخص مناهج البحث التربوي - إعداد قيس الجازي</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-card {
+            transition: transform 0.2s;
+        }
+        .section-card:active {
+            transform: scale(0.98);
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-indigo-900 text-white p-8 shadow-lg text-center">
+        <h1 class="text-3xl font-bold">مناهج البحث التربوي</h1>
+        <p class="text-indigo-200 mt-2 text-lg">إعداد: <span class="font-bold text-white">قيس الجازي</span></p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="sticky-nav bg-white shadow-md">
+        <div class="flex overflow-x-auto whitespace-nowrap p-2 space-x-2 space-x-reverse justify-around border-b">
+            <button onclick="showSection('unit3')" class="nav-btn px-6 py-2 rounded-full font-medium text-indigo-900 bg-indigo-50 border border-indigo-200 hover:bg-indigo-900 hover:text-white transition">الوحدة الثالثة</button>
+            <button onclick="showSection('unit4')" class="nav-btn px-6 py-2 rounded-full font-medium text-indigo-900 bg-indigo-50 border border-indigo-200 hover:bg-indigo-900 hover:text-white transition">الوحدة الرابعة</button>
+            <button onclick="showSection('unit5')" class="nav-btn px-6 py-2 rounded-full font-medium text-indigo-900 bg-indigo-50 border border-indigo-200 hover:bg-indigo-900 hover:text-white transition">الوحدة الخامسة</button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="max-w-5xl mx-auto p-4 sm:p-8 pb-20">
+
+        <!-- Unit 3 -->
+        <section id="unit3" class="content-section">
+            <h2 class="text-2xl font-bold text-indigo-900 border-r-8 border-indigo-600 pr-4 mb-8">الوحدة الثالثة: خطوات البحث العلمي وإجراءاته</h2>
+            
+            <div class="grid grid-cols-1 gap-8">
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-indigo-700 mb-4">أولاً: الإطار العام للدراسة</h3>
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p><strong>1. الشعور بالمشكلة:</strong> نقطة البداية، وهي شعور الباحث بنوع من الغموض أو القلق أو نقص المعلومات تجاه ظاهرة معينة، مما يدفعه للتقصي.</p>
+                        <p><strong>2. تحديد المشكلة:</strong> صياغتها بعبارات واضحة ومحددة لا تقبل التأويل. ويشترط أن تكون قابلة للبحث والقياس وتوضح العلاقة بين المتغيرات.</p>
+                        <p><strong>3. أهمية البحث:</strong> تبرير القيام بالبحث من الناحيتين العلمية (الإضافة المعرفية) والعملية (حل مشكلات الواقع).</p>
+                        <p><strong>4. أهداف البحث:</strong> الغايات الدقيقة التي يسعى الباحث لتحقيقها، وتوجه جميع إجراءات البحث اللاحقة.</p>
+                    </div>
+                </div>
+
+                <div class="bg-indigo-50 p-6 rounded-3xl shadow-inner border border-indigo-100">
+                    <h3 class="text-xl font-bold text-indigo-800 mb-4">فرضيات البحث</h3>
+                    <p class="mb-4 text-gray-800">تخمينات ذكية أو حلول مؤقتة للمشكلة، ولها نوعان أساسيان:</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-indigo-500 shadow-sm">
+                            <h4 class="font-bold text-indigo-600">فرضية الإثبات (H1)</h4>
+                            <p class="text-sm italic">تشير إلى وجود علاقة دالة إحصائياً بين متغيرات البحث.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border-l-4 border-gray-400 shadow-sm">
+                            <h4 class="font-bold text-gray-600">الفرضية الصفرية (H0)</h4>
+                            <p class="text-sm italic">تقوم على نفي وجود علاقة أو أثر، ويستخدمها الباحث لعدم تحيزه.</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 p-4 bg-white rounded-xl">
+                        <h4 class="font-bold text-indigo-700 mb-2">خصائص الفرض العلمي الجيد:</h4>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>الانسجام مع الحقائق العلمية.</li>
+                            <li>القابلية للاختبار والتجريب.</li>
+                            <li>البساطة والوضوح في الصياغة.</li>
+                            <li>القدرة على تفسير الظاهرة المبحوثة.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-indigo-700 mb-4">ثانياً: محددات البحث والتعريفات</h3>
+                    <p><strong>محددات البحث:</strong> العوامل الزمانية والمكانية والبشرية التي قد تحد من تعميم النتائج.</p>
+                    <p><strong>التعريف الإجرائي:</strong> وصف المتغيرات بناءً على العمليات والقياسات الفعلية التي ستتم في البحث (مثل قياس الذكاء بالدرجة على اختبار محدد).</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-indigo-700 mb-4">ثالثاً: الإطار النظري والدراسات السابقة</h3>
+                    <p>مراجعة التراث العلمي لتجنب التكرار، وبلورة المشكلة، وتزويد الباحث بالمراجع والأدوات المناسبة، وتحديد الفجوة البحثية.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit 4 -->
+        <section id="unit4" class="content-section hidden">
+            <h2 class="text-2xl font-bold text-emerald-900 border-r-8 border-emerald-600 pr-4 mb-8">الوحدة الرابعة: أنواع العينات</h2>
+            
+            <div class="space-y-6">
+                <div class="bg-emerald-50 p-6 rounded-3xl border border-emerald-100 text-emerald-900 leading-relaxed">
+                    <p><strong>المجتمع:</strong> هو جميع مفردات الظاهرة. <br><strong>العينة:</strong> جزء من المجتمع يمثله تمثيلاً حقيقياً لتعميم النتائج.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border-t-8 border-emerald-600">
+                    <h3 class="text-xl font-bold text-emerald-700 mb-6 underline">1. العينات العشوائية (الاحتمالية)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العشوائية البسيطة</h4>
+                            <p class="text-sm">تساوي فرص الاختيار للجميع (القرعة أو الجداول العشوائية).</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العشوائية المنتظمة</h4>
+                            <p class="text-sm">الاختيار بناءً على فترات منتظمة (طول الفئة = المجتمع / العينة).</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العشوائية الطبقية</h4>
+                            <p class="text-sm">تقسيم المجتمع لطبقات متجانسة والاختيار من كل منها بنسب متساوية.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العشوائية العنقودية</h4>
+                            <p class="text-sm">تستخدم للمساحات الواسعة، حيث يتم اختيار مجموعات (عناقيد) بدلاً من أفراد.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border-t-8 border-orange-600">
+                    <h3 class="text-xl font-bold text-orange-700 mb-6 underline">2. العينات غير العشوائية (غير الاحتمالية)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العينة الملائمة (المصادفة)</h4>
+                            <p class="text-sm">اختيار أول من يصادفه الباحث (سهلة ولكن يصعب تعميمها).</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العينة المقصودة (العمدية)</h4>
+                            <p class="text-sm">اختيار أفراد محددين عمداً لخدمة أهداف البحث بدقة.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">العينة الحصصية</h4>
+                            <p class="text-sm">تقسيم المجتمع لشرائح واختيار أعداد محددة (حصص) دون عشوائية.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold">عينة كرة الثلج</h4>
+                            <p class="text-sm">الفرد الأول يرشد للثاني وهكذا، وتستخدم في الحالات النادرة أو الغامضة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unit 5 -->
+        <section id="unit5" class="content-section hidden">
+            <h2 class="text-2xl font-bold text-rose-900 border-r-8 border-rose-600 pr-4 mb-8">الوحدة الخامسة: تحليل البيانات</h2>
+            
+            <div class="space-y-8">
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-rose-700 mb-4">أولاً: إعداد البيانات وتهذيبها</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li>الفحص الأولي للبيانات للتأكد من اكتمال الاستبانات.</li>
+                        <li>تصنيف البيانات وترميزها.</li>
+                        <li>تخزين البيانات في الحاسوب لغايات المعالجة الإحصائية.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-rose-50 p-8 rounded-3xl border border-rose-100 shadow-inner">
+                    <h3 class="text-xl font-bold text-rose-800 mb-6 text-center">ثانياً: مقاييس النزعة المركزية</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-r-4 border-rose-500">
+                            <h4 class="font-bold text-rose-900">الوسط الحسابي</h4>
+                            <p class="text-sm">مجموع القيم مقسوماً على عددها. وهو الأكثر استخداماً.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-r-4 border-rose-500">
+                            <h4 class="font-bold text-rose-900">الوسط المرجح (الموزون)</h4>
+                            <p class="text-sm">عندما تختلف أهمية أو "وزن" القيم في المجموعة.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-r-4 border-rose-500">
+                            <h4 class="font-bold text-rose-900">الوسيط</h4>
+                            <p class="text-sm">القيمة التي تقع في منتصف البيانات بعد ترتيبها (تصاعدياً أو تنازلياً).</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border-r-4 border-rose-500">
+                            <h4 class="font-bold text-rose-900">المنوال</h4>
+                            <p class="text-sm">القيمة الأكثر تكراراً أو شيوعاً في مجموعة البيانات.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-rose-700 mb-4">ثالثاً: مقاييس التشتت</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-6 py-2 bg-rose-100 text-rose-800 rounded-full font-bold">المدى</span>
+                        <span class="px-6 py-2 bg-rose-100 text-rose-800 rounded-full font-bold">الانحراف المعياري</span>
+                        <span class="px-6 py-2 bg-rose-100 text-rose-800 rounded-full font-bold">التباين</span>
+                    </div>
+                    <p class="mt-4 text-gray-600 text-sm">توضح هذه المقاييس مدى تباعد أو تقارب القيم عن وسطها الحسابي.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-rose-700 mb-4">رابعاً: فحص الفرضيات</h3>
+                    <p>اختبار الفرضيات الإحصائي للوصول إلى قبول أو رفض الفرضيات الصفرية، ومن ثم استخلاص النتائج وتقديم التوصيات العلمية.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="fixed bottom-0 left-0 right-0 bg-white border-t p-4 text-center text-sm text-gray-600 shadow-2xl z-40">
+        تم إعداد هذا المحتوى بواسطة <span class="text-indigo-900 font-bold">قيس الجازي</span> | مناهج البحث التربوي 2025
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('.content-section').forEach(sec => {
+                sec.classList.add('hidden');
+            });
+            document.getElementById(sectionId).classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
+
